@@ -16,4 +16,4 @@ Use the tools of the Wesa.me server. If they are missing or answer "Unauthentica
 
 If a text is too long, shorten it with the person's agreement. Do not cut names.
 
-Saving a template is a working copy; publishing one changes what the whole organization produces from. Get a clear yes before any `publish_*` or `unpublish_*` call.
+Saving a template is a working copy; publishing one changes what the whole organization produces from. Say what will change and get a clear yes before any `publish_*` or `unpublish_*` call. When the answer has an `approve_url`, nothing has changed yet: give the person that link, and say it is done only once `check_approval` says approved.
