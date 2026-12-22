@@ -1,0 +1,40 @@
+{
+  "name": "anr",
+  "version": "1.0.0",
+  "description": "Work your a.nr bio pages, short links, QR codes and connected social accounts, and read their stats.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://a.nr",
+  "keywords": [
+    "bio-page",
+    "short-links",
+    "qr-code",
+    "social-media",
+    "analytics",
+    "arabic"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "a.nr",
+    "shortDescription": "Bio pages, short links, QR codes and socials",
+    "longDescription": "Sign in with your a.nr account, then ask for changes in plain words, in Arabic or English: edit a bio page, make a short link or a QR code, see what gets clicked, prepare a social post or a reply. Putting a page live, changing a link, posting and replying wait for your approval on a.nr.",
+    "developerName": "Theen",
+    "category": "Marketing",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://a.nr",
+    "defaultPrompt": [
+      "Which of my a.nr links got the most clicks this month?",
+      "Make a short link and a QR code for my menu",
+      "Prepare a post for my social accounts"
+    ],
+    "brandColor": "#17142E",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

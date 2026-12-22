@@ -1,0 +1,19 @@
+{
+  "name": "anr",
+  "version": "1.0.0",
+  "description": "Work your a.nr bio pages, short links, QR codes and connected social accounts, and read their stats.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://a.nr",
+  "keywords": [
+    "bio-page",
+    "short-links",
+    "qr-code",
+    "social-media",
+    "analytics",
+    "arabic"
+  ],
+  "displayName": "a.nr"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anr": {
+      "type": "http",
+      "url": "https://a.nr/mcp"
+    }
+  }
+}

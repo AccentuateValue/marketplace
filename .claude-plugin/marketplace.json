@@ -1,0 +1,24 @@
+{
+  "name": "theen",
+  "description": "Connect Claude to Theen products.",
+  "owner": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "plugins": [
+    {
+      "name": "anr",
+      "source": "./plugins/anr",
+      "displayName": "a.nr",
+      "description": "Work your a.nr bio pages, short links, QR codes and connected social accounts, and read their stats.",
+      "category": "marketing"
+    },
+    {
+      "name": "wesame",
+      "source": "./plugins/wesame",
+      "displayName": "Wesa.me",
+      "description": "Make on-brand work from your organization's Wesa.me brand book, templates, file library and public pages.",
+      "category": "design"
+    }
+  ]
+}

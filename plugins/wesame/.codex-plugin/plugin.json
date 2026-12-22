@@ -1,0 +1,40 @@
+{
+  "name": "wesame",
+  "version": "1.0.0",
+  "description": "Make on-brand work from your organization's Wesa.me brand book, templates, file library and public pages.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://wesa.me",
+  "keywords": [
+    "brand",
+    "brand-book",
+    "design",
+    "templates",
+    "digital-assets",
+    "arabic"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Wesa.me",
+    "shortDescription": "Your brand book, templates and library",
+    "longDescription": "Sign in with your Wesa.me account and the assistant works from your organization's brand: it reads the brand book before it makes anything, produces designs from your published templates, finds approved files, and checks colours, type and wording against the book. It can do only what your role in the organization allows.",
+    "developerName": "Theen",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://wesa.me",
+    "defaultPrompt": [
+      "What does our brand book say about tone of voice?",
+      "Produce an invitation from our event template",
+      "Check this text and these colours against our brand"
+    ],
+    "brandColor": "#1B3A2F",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

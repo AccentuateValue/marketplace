@@ -1,0 +1,19 @@
+{
+  "name": "wesame",
+  "version": "1.0.0",
+  "description": "Make on-brand work from your organization's Wesa.me brand book, templates, file library and public pages.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://wesa.me",
+  "keywords": [
+    "brand",
+    "brand-book",
+    "design",
+    "templates",
+    "digital-assets",
+    "arabic"
+  ],
+  "displayName": "Wesa.me"
+}

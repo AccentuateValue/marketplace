@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wesame": {
+      "type": "http",
+      "url": "https://wesa.me/mcp"
+    }
+  }
+}
