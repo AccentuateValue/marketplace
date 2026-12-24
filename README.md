@@ -6,14 +6,14 @@ Connects Claude and ChatGPT to Theen products. Each plugin holds the product's c
 | --- | --- | --- |
 | `anr` | Bio pages, short links, QR codes, socials and stats on a.nr | `https://a.nr/mcp` |
 | `wesame` | Brand book, templates, library and pages on Wesa.me | `https://wesa.me/mcp` |
-| `duan` | Drafts, design and numbers of your websites on Duan | `https://duan.site/mcp` |
+| `duan` | Drafts, menus, collections, languages, design and numbers of your websites on Duan | `https://duan.site/mcp` |
 | `lafetah` | Screens, playlists, schedule and playback on Lafetah | `https://lafetah.com/mcp` |
 | `rasiil` | Email, WhatsApp, iMessage, Telegram, push and broadcasts on Rasiil | `https://rasiil.com/mcp` |
 | `yura` | Surveys and their results on Yura | `https://yura.theen.com/mcp` |
 | `neocierge` | A hotel's guest bookings, requests, services and menus on Neocierge | `https://neocierge.com/mcp` |
 | `baytam` | A household's tasks and invitations on Baytam | `https://baytam.com/mcp` |
 
-You sign in with your own account in the browser. There are no keys to paste. Publishing and sending need your approval. You choose for each app where you give it: in the product (how every app starts), in the chat, or without being asked. Change it in the product, where your connected AI apps are listed. One exception: changes to the blocks of an a.nr page that is live show straight away.
+You sign in with your own account in the browser. There are no keys to paste. Publishing and sending need your approval. You choose for each app where you give it: in the product (how every app starts), in the chat, or without being asked. Change it in the product, where your connected AI apps are listed. On Duan you always publish in the studio. One exception: changes to the blocks of an a.nr page that is live show straight away.
 
 ## Before you connect
 
@@ -24,7 +24,7 @@ You sign in with your own account in the browser. There are no keys to paste. Pu
 | Neocierge | An owner or admin allows it for the team, under Settings, AI apps |
 | Yura | An owner or admin allows it in the workspace settings, under AI apps |
 | Baytam | Nothing, but only the owner of a household can share it |
-| Duan | Nothing. You choose which of your sites it may use when you sign in |
+| Duan | Nothing. You choose which of your sites it may use when you sign in. If you connected before version 1.1.0, connect again and allow "Prepare changes to the structure", or the tools for menus, collections, files and languages are missing |
 
 ## Claude Code
 
