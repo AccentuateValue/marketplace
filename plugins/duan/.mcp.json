@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "duan": {
+      "type": "http",
+      "url": "https://duan.site/mcp"
+    }
+  }
+}

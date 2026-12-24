@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rasiil": {
+      "type": "http",
+      "url": "https://rasiil.com/mcp"
+    }
+  }
+}

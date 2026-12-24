@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neocierge": {
+      "type": "http",
+      "url": "https://neocierge.com/mcp"
+    }
+  }
+}

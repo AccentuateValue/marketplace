@@ -1,0 +1,19 @@
+{
+  "name": "rasiil",
+  "version": "1.0.0",
+  "description": "Prepare your team's email, WhatsApp, iMessage, Telegram and push messages in Rasiil, read replies, and see what was delivered.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://rasiil.com",
+  "keywords": [
+    "email",
+    "whatsapp",
+    "push-notifications",
+    "broadcasts",
+    "deliverability",
+    "arabic"
+  ],
+  "displayName": "Rasiil"
+}

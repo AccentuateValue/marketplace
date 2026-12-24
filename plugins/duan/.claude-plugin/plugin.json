@@ -1,0 +1,19 @@
+{
+  "name": "duan",
+  "version": "1.0.0",
+  "description": "Work on all your Duan websites: read what is published, write drafts of pages, articles and email journeys, change a site's design, and read its numbers.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://duan.site",
+  "keywords": [
+    "website",
+    "publishing",
+    "cms",
+    "content",
+    "themes",
+    "arabic"
+  ],
+  "displayName": "Duan"
+}

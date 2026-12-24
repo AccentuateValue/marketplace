@@ -1,0 +1,40 @@
+{
+  "name": "rasiil",
+  "version": "1.0.0",
+  "description": "Prepare your team's email, WhatsApp, iMessage, Telegram and push messages in Rasiil, read replies, and see what was delivered.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://rasiil.com",
+  "keywords": [
+    "email",
+    "whatsapp",
+    "push-notifications",
+    "broadcasts",
+    "deliverability",
+    "arabic"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Rasiil",
+    "shortDescription": "Email, WhatsApp, push and broadcasts",
+    "longDescription": "Sign in with your Rasiil account, then ask in plain words, in Arabic or English: write an email or a WhatsApp reply, prepare an announcement, find what a customer wrote, see what bounced. Everything the assistant writes waits for your approval in Rasiil before it is sent. An admin has to allow AI apps for the team first.",
+    "developerName": "Theen",
+    "category": "Communication",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://rasiil.com",
+    "defaultPrompt": [
+      "What did customers write to us this week?",
+      "Prepare an announcement to our subscribers",
+      "How did our last broadcast land?"
+    ],
+    "brandColor": "#FF5A00",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

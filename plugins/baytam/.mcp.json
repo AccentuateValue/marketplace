@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "baytam": {
+      "type": "http",
+      "url": "https://baytam.com/mcp"
+    }
+  }
+}

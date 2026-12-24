@@ -1,0 +1,20 @@
+{
+  "name": "neocierge",
+  "version": "1.0.0",
+  "description": "Work your hotel's Neocierge concierge: guest bookings and requests, services, venues and menus. For hotel teams, not guests.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://neocierge.com",
+  "keywords": [
+    "hotel",
+    "hospitality",
+    "concierge",
+    "bookings",
+    "guest-requests",
+    "menus",
+    "arabic"
+  ],
+  "displayName": "Neocierge"
+}

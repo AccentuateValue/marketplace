@@ -19,6 +19,48 @@
       "displayName": "Wesa.me",
       "description": "Make on-brand work from your organization's Wesa.me brand book, templates, file library and public pages.",
       "category": "design"
+    },
+    {
+      "name": "lafetah",
+      "source": "./plugins/lafetah",
+      "displayName": "Lafetah",
+      "description": "Run your team's Lafetah digital signage: check screens, build playlists, plan the schedule and see what was played.",
+      "category": "marketing"
+    },
+    {
+      "name": "rasiil",
+      "source": "./plugins/rasiil",
+      "displayName": "Rasiil",
+      "description": "Prepare your team's email, WhatsApp, iMessage, Telegram and push messages in Rasiil, read replies, and see what was delivered.",
+      "category": "communication"
+    },
+    {
+      "name": "neocierge",
+      "source": "./plugins/neocierge",
+      "displayName": "Neocierge",
+      "description": "Work your hotel's Neocierge concierge: guest bookings and requests, services, venues and menus. For hotel teams, not guests.",
+      "category": "productivity"
+    },
+    {
+      "name": "baytam",
+      "source": "./plugins/baytam",
+      "displayName": "Baytam",
+      "description": "See your household's tasks in Baytam, and prepare new tasks and invitations that you approve. For household owners.",
+      "category": "productivity"
+    },
+    {
+      "name": "yura",
+      "source": "./plugins/yura",
+      "displayName": "Yura",
+      "description": "Write surveys in Yura as private drafts, ask to publish them, and read their results summed up.",
+      "category": "productivity"
+    },
+    {
+      "name": "duan",
+      "source": "./plugins/duan",
+      "displayName": "Duan",
+      "description": "Work on all your Duan websites: read what is published, write drafts of pages, articles and email journeys, change a site's design, and read its numbers.",
+      "category": "marketing"
     }
   ]
 }

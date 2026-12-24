@@ -1,0 +1,40 @@
+{
+  "name": "lafetah",
+  "version": "1.0.0",
+  "description": "Run your team's Lafetah digital signage: check screens, build playlists, plan the schedule and see what was played.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://lafetah.com",
+  "keywords": [
+    "digital-signage",
+    "screens",
+    "playlists",
+    "schedule",
+    "proof-of-play",
+    "arabic"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Lafetah",
+    "shortDescription": "Your screens, playlists and schedule",
+    "longDescription": "Sign in with your Lafetah account, then ask in plain words, in Arabic or English: which screens need attention, what they play and when, what was really played. The assistant can add pictures and videos and build playlists. Nothing changes on a screen until you approve it in Lafetah. You need to be an admin of the team, and the team has to allow AI apps.",
+    "developerName": "Theen",
+    "category": "Marketing",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://lafetah.com",
+    "defaultPrompt": [
+      "Which of my screens need attention?",
+      "Make a playlist from these pictures for the lobby screens",
+      "What did our screens play last week?"
+    ],
+    "brandColor": "#17171A",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yura": {
+      "type": "http",
+      "url": "https://yura.theen.com/mcp"
+    }
+  }
+}

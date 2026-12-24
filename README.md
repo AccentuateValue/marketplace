@@ -6,8 +6,25 @@ Connects Claude and ChatGPT to Theen products. Each plugin holds the product's c
 | --- | --- | --- |
 | `anr` | Bio pages, short links, QR codes, socials and stats on a.nr | `https://a.nr/mcp` |
 | `wesame` | Brand book, templates, library and pages on Wesa.me | `https://wesa.me/mcp` |
+| `duan` | Drafts, design and numbers of your websites on Duan | `https://duan.site/mcp` |
+| `lafetah` | Screens, playlists, schedule and playback on Lafetah | `https://lafetah.com/mcp` |
+| `rasiil` | Email, WhatsApp, iMessage, Telegram, push and broadcasts on Rasiil | `https://rasiil.com/mcp` |
+| `yura` | Surveys and their results on Yura | `https://yura.theen.com/mcp` |
+| `neocierge` | A hotel's guest bookings, requests, services and menus on Neocierge | `https://neocierge.com/mcp` |
+| `baytam` | A household's tasks and invitations on Baytam | `https://baytam.com/mcp` |
 
-You sign in with your own account in the browser. There are no keys to paste. On Wesa.me, an admin has to open the organization to connected apps first.
+You sign in with your own account in the browser. There are no keys to paste. Publishing and sending wait for your approval in the product. One exception: changes to the blocks of an a.nr page that is live show straight away.
+
+## Before you connect
+
+| Product | What has to be allowed first |
+| --- | --- |
+| Wesa.me | An admin opens the organization to connected apps |
+| Lafetah, Rasiil | An admin allows it for the team, under Settings, AI apps. On Lafetah you have to be an admin yourself |
+| Neocierge | An owner or admin allows it for the team, under Settings, AI apps |
+| Yura | An owner or admin allows it in the workspace settings, under AI apps |
+| Baytam | Nothing, but only the owner of a household can share it |
+| Duan | Nothing. You choose which of your sites it may use when you sign in |
 
 ## Claude Code
 
@@ -17,7 +34,7 @@ claude plugin install anr@theen
 claude plugin install wesame@theen
 ```
 
-Then run `/mcp` in a session, choose the product and sign in.
+Install the others the same way, by the name in the table. Then run `/mcp` in a session, choose the product and sign in.
 
 ## Codex and the ChatGPT desktop app
 
@@ -26,6 +43,8 @@ codex plugin marketplace add AccentuateValue/marketplace
 codex plugin add anr@theen
 codex plugin add wesame@theen
 ```
+
+Install the others the same way.
 
 In the desktop app, restart it after adding the marketplace, then install from the Theen list in Plugins.
 

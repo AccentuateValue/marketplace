@@ -1,0 +1,19 @@
+{
+  "name": "lafetah",
+  "version": "1.0.0",
+  "description": "Run your team's Lafetah digital signage: check screens, build playlists, plan the schedule and see what was played.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://lafetah.com",
+  "keywords": [
+    "digital-signage",
+    "screens",
+    "playlists",
+    "schedule",
+    "proof-of-play",
+    "arabic"
+  ],
+  "displayName": "Lafetah"
+}

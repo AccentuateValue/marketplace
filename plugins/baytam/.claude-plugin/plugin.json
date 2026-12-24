@@ -1,0 +1,19 @@
+{
+  "name": "baytam",
+  "version": "1.0.0",
+  "description": "See your household's tasks in Baytam, and prepare new tasks and invitations that you approve. For household owners.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://baytam.com",
+  "keywords": [
+    "household",
+    "home",
+    "tasks",
+    "family",
+    "domestic-staff",
+    "arabic"
+  ],
+  "displayName": "Baytam"
+}

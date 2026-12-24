@@ -1,0 +1,40 @@
+{
+  "name": "duan",
+  "version": "1.0.0",
+  "description": "Work on all your Duan websites: read what is published, write drafts of pages, articles and email journeys, change a site's design, and read its numbers.",
+  "author": {
+    "name": "Theen",
+    "url": "https://theen.com"
+  },
+  "homepage": "https://duan.site",
+  "keywords": [
+    "website",
+    "publishing",
+    "cms",
+    "content",
+    "themes",
+    "arabic"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Duan",
+    "shortDescription": "Drafts, design and numbers for your websites",
+    "longDescription": "Sign in once with your Theen account and choose which of your Duan sites the assistant may work on, and what it may do. It reads what is published, writes pages, articles and email journeys as drafts, makes a design and shows you a preview. It cannot publish or send: you do that in Duan.",
+    "developerName": "Theen",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://duan.site",
+    "defaultPrompt": [
+      "What is published on my sites?",
+      "Write a draft article about our new service",
+      "Change the design of my site and show me a preview"
+    ],
+    "brandColor": "#3B5BDB",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
