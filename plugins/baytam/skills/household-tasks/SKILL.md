@@ -19,8 +19,8 @@ Call `list_households` first. If there are several, ask which, and pass its `hou
 
 1. Prepare only what the person asked for, in their own words and language. Baytam translates it for whoever does it.
 2. Give `due_at` with an offset. Use `urgent` only if they say so: it alerts people at once.
-3. `assign_to` takes the name they said. They pick the person when they approve.
-4. `prepare_task`, then give them the `approve_url`. The task does not exist yet; it waits 24 hours. Say it was created only once `check_prepared_task` says approved, and check when they say they decided.
+3. `assign_to` takes the name they said. You are not told whether it fits someone; the owner sees and can change who does it in Baytam.
+4. `prepare_task`. Read the answer: the person chose where they approve. With a `confirm` sentence, show them all of it here, and once they say yes to it call `approve_prepared_task` with the `prepared_id` and that sentence, word for word. Without one, give them the `approve_url`, and say it was created only once `check_prepared_task` says approved. If the answer says it is already done, tell them what you did. What waits, waits 24 hours.
 5. To correct one that waits, prepare it again with `replaces`.
 
 Changing, completing or cancelling a task is done in the Baytam app. So are rides, messages, photos, wages and locations: say so if asked.

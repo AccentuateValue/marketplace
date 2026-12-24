@@ -19,7 +19,7 @@ Use the tools of the a.nr server. If they are missing or answer "Unauthenticated
 
 1. Check `list_pages` first: they may want to change a page they have. A new page counts towards their plan.
 2. `create_page` makes it switched off. Fill it with `add_block`.
-3. `publish_page` only asks for approval. Give the person the `approve_url`. Say the page is live only once `check_approval` says approved.
+3. `publish_page`, to put it live. Read the answer: the person chose where they approve. With a `confirm` sentence, show them all of it here, and once they say yes to it call `approve` with the `approval` and that sentence, word for word. Without one, give them the `approve_url`, and say the page is live only once `check_approval` says approved. If the answer says it is already done, tell them what you did.
 
 ## Review a page
 

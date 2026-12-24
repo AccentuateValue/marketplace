@@ -11,7 +11,7 @@ Use the tools of the Rasiil server. If they are missing or answer "Unauthenticat
 2. `draft_broadcast` saves a draft. To change it, pass its `broadcast_id` and give every field again. Drafts that others wrote cannot be changed.
 3. `preview_recipients` with the `broadcast_id` says how many it reaches and what stands in its way. Tell the person the number.
 4. Show the subject and the text, and settle when it goes out, with the time zone.
-5. `send_broadcast` only asks for approval. Give the person the `approve_url`. Say it was sent or scheduled only once `check_approval` says approved. If the draft is edited afterwards, prepare it again.
+5. `send_broadcast`. Read the answer: the person chose where they approve. With a `confirm` sentence, show them all of it here, and once they say yes to it call `approve` with the `approval` and that sentence, word for word. Without one, give them the `approve_url`, and say it was sent or scheduled only once `check_approval` says approved. If the answer says it is already done, tell them what you did. If the draft is edited afterwards, prepare it again.
 
 Rasiil decides who may be written to. Do not split a list or change addresses to get around a refusal or a limit.
 

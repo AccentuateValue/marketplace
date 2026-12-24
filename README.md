@@ -13,7 +13,7 @@ Connects Claude and ChatGPT to Theen products. Each plugin holds the product's c
 | `neocierge` | A hotel's guest bookings, requests, services and menus on Neocierge | `https://neocierge.com/mcp` |
 | `baytam` | A household's tasks and invitations on Baytam | `https://baytam.com/mcp` |
 
-You sign in with your own account in the browser. There are no keys to paste. Publishing and sending wait for your approval in the product. One exception: changes to the blocks of an a.nr page that is live show straight away.
+You sign in with your own account in the browser. There are no keys to paste. Publishing and sending need your approval. You choose for each app where you give it: in the product (how every app starts), in the chat, or without being asked. Change it in the product, where your connected AI apps are listed. One exception: changes to the blocks of an a.nr page that is live show straight away.
 
 ## Before you connect
 

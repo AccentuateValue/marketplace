@@ -14,6 +14,6 @@ Use the tools of the Lafetah server. If they are missing or answer "Unauthentica
 5. **Prepare one of the two:**
    - `deploy_content` changes what the screens normally play and keeps their schedule.
    - `publish_schedule` replaces everything: the normal playlist, every window and every weekly rule. Read `schedule` first and send back all that should stay.
-6. Give the person the `approve_url` and say which screens change. Say it is published only once `check_approval` says approved. `changed_since` means that something was edited in between: prepare it again.
+6. Say which screens change. Read the answer: the person chose where they approve. With a `confirm` sentence, show them all of it here, and once they say yes to it call `approve` with the `approval` and that sentence, word for word. Without one, give them the `approve_url`, and say it is published only once `check_approval` says approved. If the answer says it is already done, tell them what you did. `changed_since` means that something was edited in between: prepare it again.
 
 One-off windows take a date and time with a UTC offset. Weekly rules take the screen's local time, and day 1 is Monday.

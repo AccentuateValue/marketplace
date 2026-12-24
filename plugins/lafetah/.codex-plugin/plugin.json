@@ -1,6 +1,6 @@
 {
   "name": "lafetah",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run your team's Lafetah digital signage: check screens, build playlists, plan the schedule and see what was played.",
   "author": {
     "name": "Theen",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Lafetah",
     "shortDescription": "Your screens, playlists and schedule",
-    "longDescription": "Sign in with your Lafetah account, then ask in plain words, in Arabic or English: which screens need attention, what they play and when, what was really played. The assistant can add pictures and videos and build playlists. Nothing changes on a screen until you approve it in Lafetah. You need to be an admin of the team, and the team has to allow AI apps.",
+    "longDescription": "Sign in with your Lafetah account, then ask in plain words, in Arabic or English: which screens need attention, what they play and when, what was really played. The assistant can add pictures and videos and build playlists. Changing a screen needs your approval. You choose for each app whether to approve in Lafetah, in the chat, or not to be asked. You need to be an admin of the team, and the team has to allow AI apps.",
     "developerName": "Theen",
     "category": "Marketing",
     "capabilities": [

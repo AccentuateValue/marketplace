@@ -23,4 +23,4 @@ Never make up a price, opening hours or an ingredient. Ask.
 
 Guests read in many languages. Write in one and give the others under `translations`, Arabic first.
 
-Prepared changes wait: give the person the `approve_url`, and say guests see it only once `check_approval` says approved.
+Read the answer: the person chose where they approve. With a `confirm` sentence, show them all of it here, and once they say yes to it call `approve` with the `approval` and that sentence, word for word. Without one, give them the `approve_url`, and say guests see it only once `check_approval` says approved. If the answer says it is already done, tell them what you did.

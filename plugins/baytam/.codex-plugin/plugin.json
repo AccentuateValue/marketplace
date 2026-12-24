@@ -1,6 +1,6 @@
 {
   "name": "baytam",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "See your household's tasks in Baytam, and prepare new tasks and invitations that you approve. For household owners.",
   "author": {
     "name": "Theen",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Baytam",
     "shortDescription": "Your household's tasks and invitations",
-    "longDescription": "For the owner of a household. Sign in with your Baytam account, choose which households to share, then ask in plain words, in Arabic or English: what is left to do today, or a new task for the driver. A task or an invitation the assistant prepares does not exist until you approve it in Baytam. Rides, messages, photos, wages and locations are not shared.",
+    "longDescription": "For the owner of a household. Sign in with your Baytam account, choose which households to share, then ask in plain words, in Arabic or English: what is left to do today, or a new task for the driver. Tasks and invitations need your approval. For tasks, you choose for each app whether to approve in Baytam, in the chat, or not to be asked; invitations always wait in Baytam. Rides, messages, photos, wages and locations are not shared.",
     "developerName": "Theen",
     "category": "Productivity",
     "capabilities": [

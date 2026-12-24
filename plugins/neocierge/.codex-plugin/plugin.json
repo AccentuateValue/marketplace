@@ -1,6 +1,6 @@
 {
   "name": "neocierge",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Work your hotel's Neocierge concierge: guest bookings and requests, services, venues and menus. For hotel teams, not guests.",
   "author": {
     "name": "Theen",
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Neocierge",
     "shortDescription": "Guest bookings, requests, services and menus",
-    "longDescription": "For a hotel's own team. Sign in with your Neocierge account, then ask in plain words: what guests are waiting for, which times are free, what is booked today. The assistant can write draft services and prepare bookings, requests and menus. Nothing reaches a guest or the team until you approve it in Neocierge. It can do only what your role allows, and an owner or admin has to allow AI apps first.",
+    "longDescription": "For a hotel's own team. Sign in with your Neocierge account, then ask in plain words: what guests are waiting for, which times are free, what is booked today. The assistant can write draft services and prepare bookings, requests and menus. What reaches a guest or the team needs your approval. You choose for each app whether to approve in Neocierge, in the chat, or not to be asked. It can do only what your role allows, and an owner or admin has to allow AI apps first.",
     "developerName": "Theen",
     "category": "Business & Operations",
     "capabilities": [

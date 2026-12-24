@@ -1,6 +1,6 @@
 {
   "name": "anr",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Work your a.nr bio pages, short links, QR codes and connected social accounts, and read their stats.",
   "author": {
     "name": "Theen",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "a.nr",
     "shortDescription": "Bio pages, short links, QR codes and socials",
-    "longDescription": "Sign in with your a.nr account, then ask for changes in plain words, in Arabic or English: edit a bio page, make a short link or a QR code, see what gets clicked, prepare a social post or a reply. Putting a page live, changing a link, posting and replying wait for your approval on a.nr.",
+    "longDescription": "Sign in with your a.nr account, then ask for changes in plain words, in Arabic or English: edit a bio page, make a short link or a QR code, see what gets clicked, prepare a social post or a reply. Putting a page live, changing a link, posting and replying need your approval. You choose for each app whether to approve in a.nr, in the chat, or not to be asked.",
     "developerName": "Theen",
     "category": "Marketing",
     "capabilities": [

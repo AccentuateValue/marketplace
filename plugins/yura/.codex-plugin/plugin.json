@@ -1,6 +1,6 @@
 {
   "name": "yura",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Write surveys in Yura as private drafts, ask to publish them, and read their results summed up.",
   "author": {
     "name": "Theen",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Yura",
     "shortDescription": "Write surveys and read their results",
-    "longDescription": "Sign in with your Yura account and choose the workspaces to share. The assistant writes surveys as private drafts, tests their logic, translates them, and sums up results. It sees counts and averages, never single responses, written answers or names. A survey goes live only when you approve it in Yura. An owner or admin has to allow AI apps in the workspace first.",
+    "longDescription": "Sign in with your Yura account and choose the workspaces to share. The assistant writes surveys as private drafts, tests their logic, translates them, and sums up results. It sees counts and averages, never single responses, written answers or names. Publishing a survey needs your approval. You choose for each app whether to approve in Yura, in the chat, or not to be asked. An owner or admin has to allow AI apps in the workspace first.",
     "developerName": "Theen",
     "category": "Data & Analytics",
     "capabilities": [
